@@ -1,0 +1,15 @@
+.env
+backend/.env
+.tools/
+backend/target/
+uploads/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.log
+.DS_Store

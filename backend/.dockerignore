@@ -1,0 +1,7 @@
+target/
+uploads/
+.mvn/
+.env
+*.env
+*.log
+.git/

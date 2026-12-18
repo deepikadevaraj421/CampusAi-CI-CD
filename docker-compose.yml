@@ -1,0 +1,29 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: campusone-backend:local
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      - APP_UPLOAD_DIR=/app/uploads
+    volumes:
+      - ./uploads:/app/uploads
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: campusone-frontend:local
+    ports:
+      - "8088:80"
+    environment:
+      - BACKEND_URL=http://backend:8080
+      - API_BASE_URL=/api
+    depends_on:
+      - backend
+    restart: unless-stopped

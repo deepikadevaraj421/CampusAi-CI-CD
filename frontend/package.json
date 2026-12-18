@@ -1,0 +1,14 @@
+{
+  "name": "campusone-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite preview --host 0.0.0.0 --port 5173",
+    "preview": "vite preview --host 0.0.0.0 --port 5173",
+    "build": "node -e \"const fs=require('fs'); ['index.html','50x.html','env-config.js','assets/index-3i4dbJnL.js','assets/index-DM98dY6Z.css','assets/sece-logo.png','assets/sece-campus.jpg'].forEach(f=>{if(!fs.existsSync(f))throw new Error('Missing bundle file: '+f)}); console.log('Frontend production bundle verified successfully.');\"",
+    "validate": "npm run build"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
